@@ -6,3 +6,6 @@ The Feature Branch Workflow assumes a central repository, and master represents 
 
 In addition, feature branches can (and should) be pushed to the central repository. This makes it possible to share a feature with other developers without touching any official code. Since master is the only “special” branch, storing several feature branches on the central repository doesn’t pose any problems. Of course, this is also a convenient way to back up everybody’s local commits. The following is a walk-through of the life-cycle of a feature branch.
 
+### How looks a Feature Branching Strategy?
+
+![](https://i.imgur.com/HGHh4oe.png)
