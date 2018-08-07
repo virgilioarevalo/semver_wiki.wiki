@@ -1,7 +1,9 @@
 ## What is Feature Branch Workflow?
 
 The core idea behind the Feature Branch Workflow is that all feature development should take place in a dedicated branch instead of the master branch. This encapsulation makes it easy for multiple developers to work on a particular feature without disturbing the main codebase. It also means the master branch will never contain broken code, which is a huge advantage for continuous integration environments.
-The Feature Branch Workflow assumes a central repository, and master represents the official project history. Instead of committing directly on their local master branch, developers create a new branch every time they start work on a new feature
+
+The Feature Branch Workflow assumes a central repository, and master represents the official project history. Instead of committing directly on their local master branch, developers create a new branch every time they start work on a new feature.
+
 In addition, feature branches can (and should) be pushed to the central repository. This makes it possible to share a feature with other developers without touching any official code. Since master is the only “special” branch, storing several feature branches on the central repository doesn’t pose any problems. Of course, this is also a convenient way to back up everybody’s local commits. The following is a walk-through of the life-cycle of a feature branch.
 
 ## How looks a Feature Branching Strategy?
@@ -12,9 +14,13 @@ In addition, feature branches can (and should) be pushed to the central reposito
 
 SemVer (Semantic Versioning) provides a standardized format for conveying versioning information as well as guidelines for usage.  Software release information becomes meaningful, a glance at the number describes what to expect when consuming a new update or new piece of software.
 SemVer is a 3-component system in the format of X.Y.Z where:
+
 •	X stands for a Major version
+
 •	Y stands for a Minor version
+
 •	Z stands for a patch
+
 Some rules of SemVer are:
 1.	Each increment happens numerically with an increment of 1.
 2.	When you fix a bug and your code stays backwards compatible, you increase the patch component:
