@@ -1,3 +1,0 @@
-Sometimes when a critical bug in a production version must be resolved immediately, we need to create a hotfix branch from the corresponding tag on the master branch that marks the production version. This is necessary so that the team members on the develop branch can continue with the activities, while another person is preparing a quick production fix in the Hotfix branch. Here an example:
-
-(imagen3)
