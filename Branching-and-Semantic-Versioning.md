@@ -6,23 +6,3 @@ The Feature Branch Workflow assumes a central repository, and master represents 
 
 In addition, feature branches can (and should) be pushed to the central repository. This makes it possible to share a feature with other developers without touching any official code. Since master is the only “special” branch, storing several feature branches on the central repository doesn’t pose any problems. Of course, this is also a convenient way to back up everybody’s local commits. The following is a walk-through of the life-cycle of a feature branch.
 
-## How looks a Versioned Branching Strategy?
-
-(imagen2)
-
-### Some benefits of versioning our projects are
-
-	Keep a semantic historical track of a component
-
-	Know which version of a component is no longer backwards compatible
-
-	Avoid dependency hell when using a component in different places
-
-	Allow a component to be distributed correctly with package managers
-
-
-## Hotfix Branches
-
-Sometimes when a critical bug in a production version must be resolved immediately, we need to create a hotfix branch from the corresponding tag on the master branch that marks the production version. This is necessary so that the team members on the develop branch can continue with the activities, while another person is preparing a quick production fix in the Hotfix branch. Here an example:
-
-(imagen3)
