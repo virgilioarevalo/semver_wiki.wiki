@@ -13,7 +13,7 @@ In addition, feature branches can (and should) be pushed to the central reposito
 ## How Semantic Versioning can help us?
 
 SemVer (Semantic Versioning) provides a standardized format for conveying versioning information as well as guidelines for usage.  Software release information becomes meaningful, a glance at the number describes what to expect when consuming a new update or new piece of software.
-SemVer is a 3-component system in the format of X.Y.Z where:
+### SemVer is a 3-component system in the format of X.Y.Z where:
 
 •	X stands for a Major version
 
@@ -21,7 +21,7 @@ SemVer is a 3-component system in the format of X.Y.Z where:
 
 •	Z stands for a patch
 
-Some rules of SemVer are:
+### Some rules of SemVer are:
 
 1.	Each increment happens numerically with an increment of 1.
 
@@ -44,7 +44,7 @@ Some rules of SemVer are:
 
 •	v8.0.0 // After implementing backwards incompatible changes
 
-Some unofficial conventions are:
+### Some unofficial conventions are:
 
 	0.Y.Z (a major component of zero) is generally used for initial development
 
@@ -53,7 +53,7 @@ Some unofficial conventions are:
 
 Platforms like Git or Bitbucket, can help us with our projects versioning by using tags to define the version of our project in every branch.
 
-Example of Semantic Versioning:
+### Example of Semantic Versioning:
 
 
 	v0.0.0 // New project
@@ -89,12 +89,16 @@ Example of Semantic Versioning:
 
 (imagen2)
 
-Some benefits of versioning our projects are
+### Some benefits of versioning our projects are
 
 	Keep a semantic historical track of a component
+
 	Know which version of a component is no longer backwards compatible
+
 	Avoid dependency hell when using a component in different places
+
 	Allow a component to be distributed correctly with package managers
+
 
 ## Hotfix Branches
 
