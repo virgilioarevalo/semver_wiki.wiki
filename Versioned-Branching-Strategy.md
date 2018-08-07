@@ -1,6 +1,6 @@
 ## How looks a Versioned Branching Strategy?
 
-(imagen2)
+![](https://imgur.com/Y4NBGj8)
 
 ### Some benefits of versioning our projects are
 
